@@ -10,6 +10,14 @@ Seminars, lectures, and conference presentations on tensor-network algorithms, q
 
 ## Invited talks and lectures
 
+2026-12-04
+
+### Resolving Long-Range Antiferromagnetic Ising Criticality via Finite-Size Scaling in Infinite Systems
+
+C. N. Yang Institute for Mathematics and Fundamental Physics, online invited seminar (host: Prof. Youjin Deng).
+
+*Abstract. Do antiferromagnetic long-range couplings change Ising criticality? For over a decade the numerics have disagreed: the exponents say Ising, the conformal data say otherwise. We have developed two frameworks to settle this. Transfer-matrix calculus simulates the thermodynamic limit with the exact power law at high precision and efficiency. Finite-size scaling with infinite boundary conditions turns a single infinite state into finite systems of every size. Together they locate the critical point to a few parts in 10<sup>6</sup>. With these advances, we rule out the deviations of the conformal data reported for σ ≥ 1/4. These methods provide a new paradigm for studying long-range one-dimensional quantum systems.*
+
 2026-07-27
 
 ### How to talk to the Wish Machine?
