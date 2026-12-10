@@ -8,7 +8,7 @@ Research record
 
 7 peer-reviewed journal articles and 3 preprints. Research on tensor-network algorithms, quantum spin liquids, frustrated magnets, and long-range quantum systems.
 
-† Equal contribution. Updated 9 December 2026.
+† Equal contribution. Updated 11 December 2026.
 
 ## Preprints
 

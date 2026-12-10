@@ -8,7 +8,7 @@ Curriculum vitae
 
 Postdoctoral researcher at the University of Amsterdam, working with Philippe Corboz on tensor-network methods for quantum many-body physics.
 
-Amsterdam, The Netherlands · Updated 9 December 2026
+Amsterdam, The Netherlands · Updated 11 December 2026
 
 [Download CV (PDF)](/files/Qi_Yang_CV.pdf) [q.yang2@uva.nl](mailto:q.yang2@uva.nl) [ORCID](https://orcid.org/0000-0002-7325-3100) [Google Scholar](https://t.ly/P9R_s) [GitHub](https://github.com/qiyang-ustc)
 
@@ -140,7 +140,7 @@ Dian Wu, Riccardo Rossi, Filippo Vicentini, Nikita Astrakhantsev, Federico Becca
 
 University of Amsterdam; jointly with Philippe Corboz.
 
-2025 - present
+2025 - Aug 2026
 
 ### Willem Herter, M.Sc. co-supervision
 
