@@ -6,11 +6,19 @@ Research record
 
 # Publications
 
-7 peer-reviewed journal articles and 2 preprints. Research on tensor-network algorithms, quantum spin liquids, frustrated magnets, and long-range quantum systems.
+7 peer-reviewed journal articles and 3 preprints. Research on tensor-network algorithms, quantum spin liquids, frustrated magnets, and long-range quantum systems.
 
-† Equal contribution. Updated 16 November 2026.
+† Equal contribution. Updated 9 December 2026.
 
 ## Preprints
+
+2026
+
+### [Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions](https://arxiv.org/abs/2612.14696)
+
+**Qi Yang**, Hong-Hao Tu, Youjin Deng, Philippe Corboz. *arXiv:2612.14696 (2026)*.
+
+[arXiv](https://arxiv.org/abs/2612.14696) [PDF](https://arxiv.org/pdf/2612.14696)
 
 2026
 

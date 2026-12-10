@@ -21,6 +21,16 @@ I develop tensor-network methods for quantum many-body physics, from long-range 
 
 2026 · Preprint
 
+### [Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions](https://arxiv.org/abs/2612.14696)
+
+**Qi Yang**, Hong-Hao Tu, Youjin Deng, Philippe Corboz. *arXiv:2612.14696 (2026).*
+
+Finite-size scaling with infinite boundary conditions, combined with transfer-matrix calculus, shows that the critical point is described by the Ising conformal field theory from σ = 2 down to σ = 1/4, with critical fields up to three orders of magnitude more precise than in previous studies.
+
+[arXiv](https://arxiv.org/abs/2612.14696) [PDF](https://arxiv.org/pdf/2612.14696)
+
+2026 · Preprint
+
 ### [Transfer-Matrix Calculus for Infinite Matrix Product States](https://arxiv.org/abs/2611.18427)
 
 **Qi Yang**, Philippe Corboz. *arXiv:2611.18427 (2026).*
