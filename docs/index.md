@@ -6,7 +6,7 @@ Postdoctoral researcher / University of Amsterdam
 
 # Qi Yang
 
-I develop tensor-network methods for quantum many-body physics, from long-range interactions to frustrated quantum magnets. My work connects numerical linear algebra, scalable algorithms, and scientific software.
+I build tensor-network methods that remove approximations long accepted in quantum many-body physics, and use the resulting precision to settle open physical questions. Transfer-matrix calculus keeps long-range interactions exact in infinite matrix product states; QR-accelerated iPEPS brings frustrated magnets and quantum spin liquids within reach of high-precision two-dimensional simulations.
 
 **Research:** iMPS and iPEPS, long-range criticality, quantum spin liquids, and efficient tensor-network contractions.
 
@@ -14,6 +14,26 @@ I develop tensor-network methods for quantum many-body physics, from long-range 
 [GitHub](https://github.com/qiyang-ustc)
 [Email](mailto:q.yang2@uva.nl)
 [ORCID](https://orcid.org/0000-0002-7325-3100) [CV](/cv/) [CV (PDF)](/files/Qi_Yang_CV.pdf)
+
+## Recent
+
+2026-12-09 · Preprint
+
+### [Long-range antiferromagnetic Ising chain: Ising criticality resolved for 1/4 ≤ σ ≤ 2](https://arxiv.org/abs/2612.14696)
+
+With Hong-Hao Tu, Youjin Deng, and Philippe Corboz. arXiv:2612.14696.
+
+2026-12-04 · Talk
+
+### [Online seminar at the C. N. Yang Institute for Mathematics and Fundamental Physics](/talks/)
+
+Resolving long-range antiferromagnetic Ising criticality via finite-size scaling in infinite systems.
+
+2026-11 · Preprint
+
+### [Transfer-matrix calculus for infinite matrix product states](https://arxiv.org/abs/2611.18427)
+
+With Philippe Corboz. arXiv:2611.18427.
 
 ## Selected publications
 
@@ -43,7 +63,7 @@ A framework for infinite-MPS ground states, excitations, and variances that trea
 
 ### [Transfer-matrix functions for algebraically decaying interactions in variational infinite matrix product states](https://arxiv.org/abs/2606.20522)
 
-**Qi Yang**.
+**Qi Yang**. *arXiv:2606.20522 (2026).*
 
 Direct evaluation of algebraic interaction tails through iMPS transfer-matrix functions, without replacing the Hamiltonian by a finite sum of exponentials.
 
@@ -77,13 +97,13 @@ iMPS
 
 ### Long-range systems
 
-I develop variational iMPS methods that sum algebraically decaying interactions directly through transfer-matrix functions. This connects numerical linear algebra and stable differentiation to the study of long-range quantum systems and criticality.
+Transfer-matrix calculus writes a long-range interaction as a function of the iMPS transfer matrix, so that ground states, excitations, and energy variances are computed with the exact interaction directly in the thermodynamic limit; the standard MPO approach is a special case. Combined with finite-size scaling with infinite boundary conditions, it shows that the long-range antiferromagnetic Ising chain is described by the Ising conformal field theory from σ = 2 down to σ = 1/4.
 
 iPEPS
 
 ### Two-dimensional quantum matter
 
-I develop scalable iPEPS contraction and optimization algorithms, including QR-based CTMRG and preconditioning, and use them to study frustrated magnets, spin liquids, and the interplay of topological and symmetry-breaking orders.
+QR-based CTMRG replaces costly decompositions in iPEPS contraction, with speedups of up to two orders of magnitude, and environment-based preconditioning stabilizes optimization. With these tools I study frustrated magnets and quantum spin liquids, including the coexistence of topological and valence-bond order in higher-spin Kitaev models.
 
 ## Open-source software
 

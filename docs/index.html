@@ -34,7 +34,7 @@
 <div class="home-intro-inner">
 <p class="page-label">Postdoctoral researcher / University of Amsterdam</p>
 <h1>Qi Yang</h1>
-<p class="home-summary">I develop tensor-network methods for quantum many-body physics, from long-range interactions to frustrated quantum magnets. My work connects numerical linear algebra, scalable algorithms, and scientific software.</p>
+<p class="home-summary">I build tensor-network methods that remove approximations long accepted in quantum many-body physics, and use the resulting precision to settle open physical questions. Transfer-matrix calculus keeps long-range interactions exact in infinite matrix product states; QR-accelerated iPEPS brings frustrated magnets and quantum spin liquids within reach of high-precision two-dimensional simulations.</p>
 <p class="research-line"><strong>Research:</strong> iMPS and iPEPS, long-range criticality, quantum spin liquids, and efficient tensor-network contractions.</p>
 <nav aria-label="Profile links" class="profile-links">
 <a href="https://t.ly/P9R_s">Google Scholar</a>
@@ -44,6 +44,34 @@
 </nav>
 </div>
 </section>
+      <section class="home-section" id="recent">
+      <div class="record-heading">
+      <h2>Recent</h2>
+      </div>
+      <div class="record-list">
+      <article class="record">
+      <p class="record-date">2026-12-09 · Preprint</p>
+      <div>
+      <h3><a href="https://arxiv.org/abs/2612.14696">Long-range antiferromagnetic Ising chain: Ising criticality resolved for 1/4 ≤ σ ≤ 2</a></h3>
+      <p>With Hong-Hao Tu, Youjin Deng, and Philippe Corboz. arXiv:2612.14696.</p>
+      </div>
+      </article>
+      <article class="record">
+      <p class="record-date">2026-12-04 · Talk</p>
+      <div>
+      <h3><a href="/talks/">Online seminar at the C. N. Yang Institute for Mathematics and Fundamental Physics</a></h3>
+      <p>Resolving long-range antiferromagnetic Ising criticality via finite-size scaling in infinite systems.</p>
+      </div>
+      </article>
+      <article class="record">
+      <p class="record-date">2026-11 · Preprint</p>
+      <div>
+      <h3><a href="https://arxiv.org/abs/2611.18427">Transfer-matrix calculus for infinite matrix product states</a></h3>
+      <p>With Philippe Corboz. arXiv:2611.18427.</p>
+      </div>
+      </article>
+      </div>
+      </section>
       <section class="home-section" id="publications">
       <div class="record-heading">
       <h2>Selected publications</h2>
@@ -74,7 +102,7 @@
       <div>
       <h3><a href="https://arxiv.org/abs/2606.20522">Transfer-matrix functions for algebraically decaying interactions in variational infinite matrix product states</a>
       </h3>
-      <p><strong>Qi Yang</strong>.</p>
+      <p><strong>Qi Yang</strong>. <em>arXiv:2606.20522 (2026).</em></p>
       <p>Direct evaluation of algebraic interaction tails through iMPS transfer-matrix functions, without replacing the Hamiltonian by a finite sum of exponentials.</p>
       <div class="record-links"><a href="https://arxiv.org/abs/2606.20522">arXiv</a> <a href="https://arxiv.org/pdf/2606.20522">PDF</a>
       </div>
@@ -116,14 +144,14 @@
       <p class="record-date">iMPS</p>
       <div>
       <h3>Long-range systems</h3>
-      <p>I develop variational iMPS methods that sum algebraically decaying interactions directly through transfer-matrix functions. This connects numerical linear algebra and stable differentiation to the study of long-range quantum systems and criticality.</p>
+      <p>Transfer-matrix calculus writes a long-range interaction as a function of the iMPS transfer matrix, so that ground states, excitations, and energy variances are computed with the exact interaction directly in the thermodynamic limit; the standard MPO approach is a special case. Combined with finite-size scaling with infinite boundary conditions, it shows that the long-range antiferromagnetic Ising chain is described by the Ising conformal field theory from σ = 2 down to σ = 1/4.</p>
       </div>
       </article>
       <article class="record">
       <p class="record-date">iPEPS</p>
       <div>
       <h3>Two-dimensional quantum matter</h3>
-      <p>I develop scalable iPEPS contraction and optimization algorithms, including QR-based CTMRG and preconditioning, and use them to study frustrated magnets, spin liquids, and the interplay of topological and symmetry-breaking orders.</p>
+      <p>QR-based CTMRG replaces costly decompositions in iPEPS contraction, with speedups of up to two orders of magnitude, and environment-based preconditioning stabilizes optimization. With these tools I study frustrated magnets and quantum spin liquids, including the coexistence of topological and valence-bond order in higher-spin Kitaev models.</p>
       </div>
       </article>
       </div>
