@@ -2,6 +2,26 @@
   "updated": "9 December 2026",
   "publications": [
     {
+      "title": "Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions",
+      "url": "https://arxiv.org/abs/2612.14696",
+      "authors": "<strong>Qi Yang</strong>, Hong-Hao Tu, Youjin Deng, Philippe Corboz",
+      "year": "2026",
+      "links": [
+        [
+          "arXiv",
+          "https://arxiv.org/abs/2612.14696"
+        ],
+        [
+          "PDF",
+          "https://arxiv.org/pdf/2612.14696"
+        ]
+      ],
+      "citation": "arXiv:2612.14696 (2026)",
+      "status": "Preprint",
+      "authors_text": "Qi Yang, Hong-Hao Tu, Youjin Deng, Philippe Corboz",
+      "summary": "Finite-size scaling with infinite boundary conditions, combined with transfer-matrix calculus, shows that the critical point is described by the Ising conformal field theory from σ = 2 down to σ = 1/4, with critical fields up to three orders of magnitude more precise than in previous studies."
+    },
+    {
       "title": "Transfer-Matrix Calculus for Infinite Matrix Product States",
       "url": "https://arxiv.org/abs/2611.18427",
       "authors": "<strong>Qi Yang</strong>, Philippe Corboz",

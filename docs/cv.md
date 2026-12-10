@@ -50,7 +50,15 @@ I develop scalable iPEPS contraction and optimization algorithms, including QR-b
 
 [Publication record](/research/publications/)
 
-7 peer-reviewed journal articles and 2 preprints. † Equal contribution.
+7 peer-reviewed journal articles and 3 preprints. † Equal contribution.
+
+2026 · Preprint
+
+### [Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions](https://arxiv.org/abs/2612.14696)
+
+**Qi Yang**, Hong-Hao Tu, Youjin Deng, Philippe Corboz. *arXiv:2612.14696 (2026).*
+
+[arXiv](https://arxiv.org/abs/2612.14696) [PDF](https://arxiv.org/pdf/2612.14696)
 
 2026 · Preprint
 
