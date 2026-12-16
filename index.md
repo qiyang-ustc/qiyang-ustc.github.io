@@ -17,6 +17,12 @@ I build tensor-network methods that remove approximations long accepted in quant
 
 ## Recent
 
+2026-12-16 · Talk
+
+### [Transfer-matrix calculus at TNSAA 2026, RIKEN R-CCS, Kobe](/talks/)
+
+Contributed talk at Tensor Network States: Algorithms and Applications.
+
 2026-12-09 · Preprint
 
 ### [Long-range antiferromagnetic Ising chain: Ising criticality resolved for 1/4 ≤ σ ≤ 2](https://arxiv.org/abs/2612.14696)

@@ -8,7 +8,7 @@ Curriculum vitae
 
 Postdoctoral researcher at the University of Amsterdam, working with Philippe Corboz on tensor-network methods for quantum many-body physics.
 
-Amsterdam, The Netherlands · Updated 11 December 2026
+Amsterdam, The Netherlands · Updated 16 December 2026
 
 [Download CV (PDF)](/files/Qi_Yang_CV.pdf) [q.yang2@uva.nl](mailto:q.yang2@uva.nl) [ORCID](https://orcid.org/0000-0002-7325-3100) [Google Scholar](https://t.ly/P9R_s) [GitHub](https://github.com/qiyang-ustc)
 
@@ -225,6 +225,12 @@ Automatic differentiation, GPU-accelerated tensor contractions, parallel computi
 ## Talks and lectures
 
 [Talks and slides](/talks/)
+
+2026-12-16
+
+### Transfer-Matrix Calculus
+
+Tensor Network States: Algorithms and Applications (TNSAA 2026), RIKEN Center for Computational Science, Kobe, Japan.
 
 2026-12-04
 
