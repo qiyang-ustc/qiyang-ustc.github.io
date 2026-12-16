@@ -1,16 +1,25 @@
-# Blog
+---
+title: Notes
+---
 
-Welcome to my blog! Here you'll find posts about:
+# Notes
 
-- Tensor Networks and Numerical Methods
-- Scientific Computing
-- Software Development
-- And more...
+On numerical methods, scientific software and the tools I use.
 
-## Recent Posts
+30 Jun 2026
 
-[C++ in Computational Physics in the Era of LLM Agentic Coding](llm-agentic-coding-cpp-computational-physics.md) - A benchmark-driven note on Julia oracles, native C++/CUDA kernels, and LLM agents as optimization collaborators.
+### [C++ in Computational Physics in the Era of LLM Agentic Coding](/blog/llm-agentic-coding-cpp-computational-physics/)
 
-[LMSVD and Beyond](lmsvd.md) - An exploration of the LMSVD algorithm and its applications in tensor networks.
+How we checked optimized C++ and CUDA kernels against Julia reference implementations.
 
-[MkDocs Setup](mkdocs.md) - Guide to setting up MkDocs for documentation.
+22 Nov 2024
+
+### [LMSVD and Beyond](/blog/lmsvd/)
+
+Reusing information from one matrix decomposition to accelerate the next.
+
+16 Nov 2024
+
+### [Why I use MkDocs to build my blog](/blog/mkdocs/)
+
+Publishing technical writing with Markdown and typeset mathematics.

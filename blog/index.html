@@ -1,84 +1,55 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Technical notes by Qi Yang.">
-    <title>Notes - Qi Yang</title>
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../assets/site.css?v=20260709a">
-    <script src="../assets/site.js?v=20260709a" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="nav-shell">
-        <a class="brand" href="/">Qi Yang</a>
-        <nav class="nav-links" aria-label="Main navigation">
-          <a href="/">Home</a>
-          <a href="/research/publications/">Publications</a>
-          <a href="/talks/">Talks</a>
-          <a href="/posters/">Posters</a>
-          <a href="/blog/">Notes</a>
-          <a href="/cv/">CV</a>
-        </nav>
-        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
-          <span></span>
-        </button>
-      </div>
-    </header>
-
-    <main id="main">
-      <section class="page-hero">
-        <div class="page-hero-inner">
-          <p class="eyebrow">Research notes</p>
-          <h1>Notes</h1>
-          <p>Short technical notes on tensor-network numerics, scientific computing, and the tooling behind this site.</p>
-        </div>
-      </section>
-
-      <section class="page-section">
-        <div class="section-header">
-          <div>
-            <p class="section-kicker">Archive</p>
-            <h2>Technical notes</h2>
-          </div>
-        </div>
-        <div class="record-list">
-          <article class="record">
-            <p class="record-date">2026-06-30</p>
-            <div>
-              <h3><a href="/blog/llm-agentic-coding-cpp-computational-physics/">C++ in Computational Physics in the Era of LLM Agentic Coding</a></h3>
-              <p>A benchmark-driven note on Julia oracles, native C++ and CUDA kernels, and LLM agents as optimization collaborators.</p>
-            </div>
-          </article>
-          <article class="record">
-            <p class="record-date">2024-11-22</p>
-            <div>
-              <h3><a href="/blog/lmsvd/">LMSVD and Beyond</a></h3>
-              <p>Tensor networks, low-rank approximations, and the numerical structure behind large matrix decompositions.</p>
-            </div>
-          </article>
-          <article class="record">
-            <p class="record-date">2024-11-16</p>
-            <div>
-              <h3><a href="/blog/mkdocs/">Why I use MkDocs to build my blog</a></h3>
-              <p>Notes on documentation tooling, static publishing, and reliable math rendering.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <p>Qi Yang - Notes</p>
-        <div class="footer-links">
-          <a href="mailto:q.yang2@uva.nl">Email</a>
-          <a href="https://github.com/qiyang-ustc">GitHub</a>
-          <a href="https://t.ly/P9R_s">Scholar</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes | Qi Yang</title>
+  <meta name="description" content="Notes on computational physics, algorithms and scientific software.">
+  <meta name="author" content="Qi Yang">
+  <meta property="og:title" content="Notes | Qi Yang">
+  <meta property="og:description" content="Notes on computational physics, algorithms and scientific software.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://qiyang-ustc.github.io/blog/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=20261217a">
+  <script src="/assets/site.js?v=20261217a" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap mast">
+    <a href="/" class="brand"><img src="/assets/favicon.svg" alt="" width="38" height="38">Qi Yang</a>
+    <button type="button" class="nav-toggle" aria-controls="navigation" aria-expanded="false" hidden>
+      <span>Menu</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 6H19M1 14H19"/></svg>
+    </button>
+    <nav class="nav-links" id="navigation" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/research/publications/">Publications</a>
+      <a href="/talks/">Talks</a>
+      <a href="/posters/">Posters</a>
+      <a href="/blog/" aria-current="page">Notes</a>
+      <a href="/cv/">CV</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap inner">
+  <div class="page-head"><h1>Notes</h1></div>
+  <p class="lead">On numerical methods, scientific software and the tools I use.</p>
+  <div class="catalog"><article class="entry"><time datetime="2026-06-30">30 Jun 2026</time>
+<div><h3><a href="/blog/llm-agentic-coding-cpp-computational-physics/">C++ in Computational Physics in the Era of LLM Agentic Coding</a></h3><p>How we checked optimized C++ and CUDA kernels against Julia reference implementations.</p></div></article>
+<article class="entry"><time datetime="2024-11-22">22 Nov 2024</time>
+<div><h3><a href="/blog/lmsvd/">LMSVD and Beyond</a></h3><p>Reusing information from one matrix decomposition to accelerate the next.</p></div></article>
+<article class="entry"><time datetime="2024-11-16">16 Nov 2024</time>
+<div><h3><a href="/blog/mkdocs/">Why I use MkDocs to build my blog</a></h3><p>Publishing technical writing with Markdown and typeset mathematics.</p></div></article>
+</div>
+</div>
+</main>
+<footer class="wrap">
+  <div><a href="/" class="signature">Qi Yang</a><span>University of Amsterdam</span></div>
+  <div><a href="mailto:q.yang2@uva.nl">q.yang2@uva.nl</a><a href="https://github.com/qiyang-ustc">GitHub</a><a href="https://t.ly/P9R_s">Scholar</a><a href="https://orcid.org/0000-0002-7325-3100">ORCID</a></div>
+</footer>
+</body>
 </html>

@@ -1,16 +1,22 @@
 ---
-title: Qi Yang, Ph.D.
+title: Curriculum vitae
 ---
-
-Curriculum vitae
 
 # Qi Yang, Ph.D.
 
-Postdoctoral researcher at the University of Amsterdam, working with Philippe Corboz on tensor-network methods for quantum many-body physics.
+[Download CV](/files/Qi_Yang_CV.pdf)
 
-Amsterdam, The Netherlands · Updated 16 December 2026
+Postdoctoral researcher at the University of Amsterdam
 
-[Download CV (PDF)](/files/Qi_Yang_CV.pdf) [q.yang2@uva.nl](mailto:q.yang2@uva.nl) [ORCID](https://orcid.org/0000-0002-7325-3100) [Google Scholar](https://t.ly/P9R_s) [GitHub](https://github.com/qiyang-ustc)
+[q.yang2@uva.nl](mailto:q.yang2@uva.nl) [ORCID](https://orcid.org/0000-0002-7325-3100) [Google Scholar](https://t.ly/P9R_s) [GitHub](https://github.com/qiyang-ustc)
+
+Updated 16 December 2026
+
+## Research
+
+I showed how to sum power-law interactions in infinite matrix product states using functions of the transfer matrix. With Philippe Corboz, I developed this idea into transfer-matrix calculus. We used it to resolve the critical behavior of the long-range antiferromagnetic Ising chain and to compute real-frequency spectra in the continuum.
+
+In two dimensions, I develop faster methods for contracting and optimizing iPEPS using QR decompositions and preconditioning. My work on frustrated quantum magnets has revealed how topological and valence-bond order can coexist in higher-spin Kitaev models.
 
 ## Appointments and education
 
@@ -18,7 +24,7 @@ Sep 2024 - present
 
 ### Postdoctoral researcher
 
-University of Amsterdam, Institute for Theoretical Physics. Supervisor: Philippe Corboz.
+Institute for Theoretical Physics, University of Amsterdam. Supervisor: Philippe Corboz.
 
 Sep 2019 - Jun 2024
 
@@ -32,213 +38,189 @@ Sep 2015 - Jun 2019
 
 University of Science and Technology of China. Advisor: Youjin Deng. GPA: 3.79/4.3.
 
-## Research interests
-
-iMPS
-
-### Long-range systems
-
-I develop variational iMPS methods that sum algebraically decaying interactions directly through transfer-matrix functions. This connects numerical linear algebra and stable differentiation to the study of long-range quantum systems and criticality.
-
-iPEPS
-
-### Two-dimensional quantum matter
-
-I develop scalable iPEPS contraction and optimization algorithms, including QR-based CTMRG and preconditioning, and use them to study frustrated magnets, spin liquids, and the interplay of topological and symmetry-breaking orders.
-
 ## Publications
 
-[Publication record](/research/publications/)
+7 articles and 4 preprints. † Equal contribution.
 
-7 peer-reviewed journal articles and 3 preprints. † Equal contribution.
+[Search papers](/research/publications/) [Publication list (PDF)](/files/Qi_Yang_Publication_List.pdf)
 
-2026 · Preprint
+2026 Preprint
+
+### [Transfer-Matrix Calculus for the One-Dimensional Many-Body Schrödinger Equation in the Continuum](https://arxiv.org/abs/2612.22328)
+
+**Qi Yang**, Philippe Corboz
+
+arXiv:2612.22328 (2026)
+
+2026 Preprint
 
 ### [Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions](https://arxiv.org/abs/2612.14696)
 
-**Qi Yang**, Hong-Hao Tu, Youjin Deng, Philippe Corboz. *arXiv:2612.14696 (2026).*
+**Qi Yang**, Hong-Hao Tu, Youjin Deng, Philippe Corboz
 
-[arXiv](https://arxiv.org/abs/2612.14696) [PDF](https://arxiv.org/pdf/2612.14696)
+arXiv:2612.14696 (2026)
 
-2026 · Preprint
+2026 Preprint
 
 ### [Transfer-Matrix Calculus for Infinite Matrix Product States](https://arxiv.org/abs/2611.18427)
 
-**Qi Yang**, Philippe Corboz. *arXiv:2611.18427 (2026).*
+**Qi Yang**, Philippe Corboz
 
-[arXiv](https://arxiv.org/abs/2611.18427) [PDF](https://arxiv.org/pdf/2611.18427)
+arXiv:2611.18427 (2026)
 
-2026 · Preprint
+2026 Preprint
 
 ### [Transfer-matrix functions for algebraically decaying interactions in variational infinite matrix product states](https://arxiv.org/abs/2606.20522)
 
-**Qi Yang**. *arXiv:2606.20522 (2026).*
+**Qi Yang**
 
-[arXiv](https://arxiv.org/abs/2606.20522) [PDF](https://arxiv.org/pdf/2606.20522)
+arXiv:2606.20522 (2026)
 
-2026
+2026 PRL
 
 ### [Topological and Trivial Valence-Bond Orders in Higher-Spin Kitaev Models](https://doi.org/10.1103/7q31-xxsd)
 
-Xing-Yu Zhang†, **Qi Yang**†, Philippe Corboz, Jutho Haegeman, Yuchi He. *Physical Review Letters 137, 176502 (2026).*
+Xing-Yu Zhang†, **Qi Yang**†, Philippe Corboz, Jutho Haegeman, Yuchi He
 
-[DOI](https://doi.org/10.1103/7q31-xxsd) [arXiv](https://arxiv.org/abs/2511.07415) [PDF](https://arxiv.org/pdf/2511.07415)
+Physical Review Letters 137, 176502 (2026)
 
-2026
+2026 PRB
 
 ### [Accelerating two-dimensional tensor network contractions using QR decompositions](https://doi.org/10.1103/ptls-kr9z)
 
-Yining Zhang†, **Qi Yang**†, Philippe Corboz. *Physical Review B 113, L201106 (2026).*
+Yining Zhang†, **Qi Yang**†, Philippe Corboz
 
-[DOI](https://doi.org/10.1103/ptls-kr9z) [arXiv](https://arxiv.org/abs/2505.00494) [PDF](https://arxiv.org/pdf/2505.00494)
+Physical Review B 113, L201106 (2026)
 
-2026
+2026 PRB
 
 ### [Accelerating two-dimensional tensor network optimization by preconditioning](https://doi.org/10.1103/h396-yc28)
 
-Xing-Yu Zhang†, **Qi Yang**†, Philippe Corboz, Jutho Haegeman, Wei Tang. *Physical Review B 113, 125111 (2026).*
+Xing-Yu Zhang†, **Qi Yang**†, Philippe Corboz, Jutho Haegeman, Wei Tang
 
-[DOI](https://doi.org/10.1103/h396-yc28)
+Physical Review B 113, 125111 (2026)
 
-2026
+2026 PRB
 
 ### [Efficient iPEPS simulation on the honeycomb lattice via QR-based corner transfer matrix renormalization group](https://doi.org/10.1103/9gmp-byx8)
 
-**Qi Yang**, Philippe Corboz. *Physical Review B 113, 085109 (2026).*
+**Qi Yang**, Philippe Corboz
 
-[DOI](https://doi.org/10.1103/9gmp-byx8)
+Physical Review B 113, 085109 (2026)
 
-2025
+2025 PRX Quantum
 
 ### [Alternating and Gaussian Fermionic Isometric Tensor Network States](https://doi.org/10.1103/8ypw-c8t4)
 
-Yantao Wu, Zhehao Dai, Sajant Anand, Sheng-Hsuan Lin, **Qi Yang**, Lei Wang, Frank Pollmann, Michael P. Zaletel. *PRX Quantum 6, 040324 (2025).*
+Yantao Wu, Zhehao Dai, Sajant Anand, Sheng-Hsuan Lin, **Qi Yang**, Lei Wang, Frank Pollmann, Michael P. Zaletel
 
-[DOI](https://doi.org/10.1103/8ypw-c8t4)
+PRX Quantum 6, 040324 (2025)
 
-2024
+2024 Science
 
 ### [Variational benchmarks for quantum many-body problems](https://doi.org/10.1126/science.adg9774)
 
-Dian Wu, Riccardo Rossi, Filippo Vicentini, Nikita Astrakhantsev, Federico Becca, Xiaodong Cao, Juan Carrasquilla, Francesco Ferrari, Antoine Georges, Mohamed Hibat-Allah, Masatoshi Imada, Andreas M Läuchli, Guglielmo Mazzola, Antonio Mezzacapo, Andrew Millis, Javier Robledo Moreno, Titus Neupert, Yusuke Nomura, Jannes Nys, Olivier Parcollet, Rico Pohle, Imelda Romero, Michael Schmid, J Maxwell Silvester, Sandro Sorella, Luca F Tocchio, Lei Wang, Steven R White, Alexander Wietek, **Qi Yang**, Yiqi Yang, Shiwei Zhang, Giuseppe Carleo. *Science 386, 296-301 (2024).*
+Dian Wu, Riccardo Rossi, Filippo Vicentini, Nikita Astrakhantsev, Federico Becca, Xiaodong Cao, Juan Carrasquilla, Francesco Ferrari, Antoine Georges, Mohamed Hibat-Allah, Masatoshi Imada, Andreas M Läuchli, Guglielmo Mazzola, Antonio Mezzacapo, Andrew Millis, Javier Robledo Moreno, Titus Neupert, Yusuke Nomura, Jannes Nys, Olivier Parcollet, Rico Pohle, Imelda Romero, Michael Schmid, J Maxwell Silvester, Sandro Sorella, Luca F Tocchio, Lei Wang, Steven R White, Alexander Wietek, **Qi Yang**, Yiqi Yang, Shiwei Zhang, Giuseppe Carleo
 
-[DOI](https://doi.org/10.1126/science.adg9774)
+Science 386, 296-301 (2024)
 
-2023
+2023 PRB
 
 ### [Projected d-wave superconducting state: A fermionic projected entangled pair state study](https://doi.org/10.1103/PhysRevB.107.125128)
 
-**Qi Yang**, Xing-Yu Zhang, Hai-Jun Liao, Hong-Hao Tu, Lei Wang. *Physical Review B 107, 125128 (2023).*
+**Qi Yang**, Xing-Yu Zhang, Hai-Jun Liao, Hong-Hao Tu, Lei Wang
 
-[DOI](https://doi.org/10.1103/PhysRevB.107.125128)
+Physical Review B 107, 125128 (2023)
+
+## EuroHPC computing allocations
+
+Principal investigator for the following projects.
+
+Sep 2026 - Aug 2027
+
+### EuroHPC Development Access
+
+18,000 AMD MI250X GPU hours for extensions of QR-based CTMRG.
+
+Sep 2026 - Nov 2026
+
+### EuroHPC Benchmark Access
+
+220,000 CPU hours for large-scale iMPS calculations with transfer-matrix functions.
+
+Jun 2025 - Jun 2026
+
+### EuroHPC Development Access
+
+14,000 NVIDIA H100 GPU hours for large-scale tensor-network simulations.
 
 ## Supervision and mentoring
 
+Joint supervision with Philippe Corboz at the University of Amsterdam.
+
 2024 - present
 
-### Yining Zhang, Ph.D. co-supervision
+### Yining Zhang
 
-University of Amsterdam; jointly with Philippe Corboz.
+Ph.D. student
 
 2025 - Aug 2026
 
-### Willem Herter, M.Sc. co-supervision
+### Willem Herter
 
-University of Amsterdam; jointly with Philippe Corboz.
-
-## Research funding and computing
-
-2025 - 2026
-
-### Principal Investigator, EuroHPC Development Access
-
-Awarded 14,000 NVIDIA H100 GPU hours for large-scale tensor-network simulations.
+M.Sc. student
 
 ## Open-source software
 
-Personal projects and contributions to collaborative open-source software.
+[transfer-matrix-imps](https://github.com/qiyang-ustc/transfer-matrix-imps)
 
-### [QRCTM](https://github.com/qiyang-ustc/QRCTM)
+Julia implementation of transfer-matrix functions for long-range iMPS calculations.
+
+[QRCTM](https://github.com/qiyang-ustc/QRCTM)
 
 Reference implementation of QR-based CTMRG for efficient iPEPS contractions.
 
-### [omeinsum](https://github.com/qiyang-ustc/omeinsum)
+[omeinsum](https://github.com/qiyang-ustc/omeinsum)
 
-PyTorch tensor contractions with slicing, checkpointing, path optimization, and multi-GPU dispatch.
+PyTorch tensor contractions with checkpointing, slicing and multi-GPU execution.
 
-### [jaxctmrg](https://github.com/qiyang-ustc/jaxctmrg)
+[jaxctmrg](https://github.com/qiyang-ustc/jaxctmrg)
 
 Pedagogical CTMRG implementation with automatic differentiation in JAX.
 
-### [Gaussian-fPEPS](https://github.com/TensorBFS/Gaussian-fPEPS)
+[Gaussian-fPEPS](https://github.com/TensorBFS/Gaussian-fPEPS)
 
 Tools for translating Gaussian fermionic PEPS into generic fPEPS.
 
-### [varbench](https://github.com/varbench/varbench)
+[varbench](https://github.com/varbench/varbench)
 
 Collaborative benchmarks of variational methods for quantum many-body problems.
 
-### [TeneT.jl](https://github.com/XingyuZhang2018/TeneT.jl)
+[TeneT.jl](https://github.com/XingyuZhang2018/TeneT.jl)
 
 Julia library for two-dimensional infinite tensor networks.
 
 ## Technical expertise
 
-Methods
-
-### Tensor networks and numerical linear algebra
-
-iMPS, iPEPS, CTMRG, variational optimization, Krylov methods, preconditioning, and Monte Carlo.
-
-Computing
-
-### Differentiable and scalable scientific computing
-
-Automatic differentiation, GPU-accelerated tensor contractions, parallel computing, and Slurm workflows.
-
-## Awards
-
-2022
-
-### Outstanding Scholarship, IOP, Excellent Prize (top 10%)
-
-2019
-
-### Outstanding Students Scholarship, IOP, B-class
-
-2018
-
-### Competition of Physical Experiments, USTC, Premium Prize
-
-2017
-
-### Academic Scholarship, USTC, Silver Prize
-
-2016
-
-### Academic Scholarship, USTC, Bronze Prize
-
-2014
-
-### Chinese Physics Olympiad, Anhui, First Prize; Chinese Mathematics Olympiad, Anhui, Second Prize
+I work with iMPS, iPEPS, CTMRG, Monte Carlo and variational methods. My numerical work involves Krylov methods, preconditioning, automatic differentiation and GPU programming. I run parallel calculations on clusters using Slurm.
 
 ## Talks and lectures
 
-[Talks and slides](/talks/)
-
-2026-12-16
+16 Dec 2026 Contributed
 
 ### Transfer-Matrix Calculus
 
 Tensor Network States: Algorithms and Applications (TNSAA 2026), RIKEN Center for Computational Science, Kobe, Japan.
 
-2026-12-04
+[Program](https://www.tnsaa2026.qiqb.osaka-u.ac.jp/program/)
+
+4 Dec 2026 Invited
 
 ### Resolving Long-Range Antiferromagnetic Ising Criticality via Finite-Size Scaling in Infinite Systems
 
 C. N. Yang Institute for Mathematics and Fundamental Physics, online invited seminar (host: Prof. Youjin Deng).
 
-2026-07-27
+27 Jul 2026 Invited
 
 ### How to talk to the Wish Machine?
 
@@ -246,25 +228,25 @@ Harnessing Quantum 2026, online invited lecture (40 min).
 
 [Program](https://giggleliu.github.io/summer-school-2026/program)
 
-May 2026
+May 2026 Invited
 
 ### iPEPS Simulations of 2D Strongly Correlated Systems in the Era of AD and GPUs
 
 Invited seminar, Hangzhou, China.
 
-Apr 2026
+Apr 2026 Invited
 
 ### Scalable iPEPS Simulations in the Era of AD and GPUs
 
 Invited seminar, Hefei, China.
 
-Apr 2026
+Apr 2026 Invited
 
 ### When Corners Meet Edges: Emergent Algebra in 2D TN Boundaries
 
 Invited seminar, Beijing, China.
 
-2026-04-12
+12 Apr 2026 Invited
 
 ### QRCTM: scalable iPEPS simulation for frustrated quantum magnets
 
@@ -272,7 +254,7 @@ Invited presentation, 14th Workshop on Quantum Many-Body Computation (QMBC-2026)
 
 [Slides](/talk/2026QMBC_QRCTM.pdf)
 
-2026-01-27
+27 Jan 2026 Invited
 
 ### Scalable iPEPS Simulations in the Era of AD and GPUs
 
@@ -280,7 +262,7 @@ Invited seminar talk, Ludwig Maximilian University of Munich, Germany.
 
 [Slides](/talk/2026LMU_iPEPS.pdf)
 
-2026-01-14
+14 Jan 2026 Invited
 
 ### Accelerating two-dimensional tensor network contractions using QR-decompositions
 
@@ -288,7 +270,7 @@ Invited workshop talk, Fixed-Point Optimization in Tensor Networks for Quantum M
 
 [Slides](/talk/2026FIXNET.pdf)
 
-2025-10-10
+10 Oct 2025 Contributed
 
 ### Exploring the Ground States of Higher-Spin Kitaev Models via QR-Accelerated iPEPS simulation
 
@@ -296,22 +278,48 @@ A Panorama of Tensor Networks, Krakow, Poland.
 
 [Slides](/talk/QRCTMforHoneycomb.pdf?v=20251122)
 
+## Awards and scholarships
+
+2022
+
+Outstanding Scholarship, IOP, Excellent Prize (top 10%)
+
+2019
+
+Outstanding Students Scholarship, IOP, B-class
+
+2018
+
+Competition of Physical Experiments, USTC, Premium Prize
+
+2017
+
+Academic Scholarship, USTC, Silver Prize
+
+2016
+
+Academic Scholarship, USTC, Bronze Prize
+
+2014
+
+First Prize in Physics and Second Prize in Mathematics, Chinese Olympiads, Anhui Province
+
 ## Academic references
 
-UvA
+Postdoctoral supervisor
 
 ### Philippe Corboz
 
-Current supervisor, University of Amsterdam.
+University of Amsterdam
 
-CAS
+Ph.D. advisor
 
 ### Lei Wang
 
-Ph.D. advisor, Institute of Physics, Chinese Academy of Sciences.
+Institute of Physics, Chinese Academy of Sciences
 
-LMU
+Collaborator
 
 ### Hong-Hao Tu
 
-Collaborator, Ludwig Maximilian University of Munich.
+LMU Munich
