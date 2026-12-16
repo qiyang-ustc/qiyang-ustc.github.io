@@ -1,0 +1,17 @@
+<p class="section-kicker">2024-11-16</p>
+      <h1>Why I use MkDocs to build my blog</h1>
+      <p>
+        I tried Jekyll first, but Ruby was not the toolchain I wanted to maintain for a technical note site. MkDocs felt closer to the Python and Markdown workflow I already use.
+      </p>
+      <div class="code-sample">
+<pre>pip install mkdocs-material
+mkdocs new my-blog
+cd my-blog
+mkdocs serve</pre>
+      </div>
+      <p>
+        It works well for math-heavy notes too:
+      </p>
+      <p>
+        $$ \frac{d x^*}{d \theta} = \left(I - \frac{\partial G}{\partial x}\right)^{-1} \frac{\partial G}{\partial \theta} $$
+      </p>

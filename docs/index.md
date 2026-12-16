@@ -2,161 +2,136 @@
 title: Qi Yang
 ---
 
-Postdoctoral researcher / University of Amsterdam
+# How should we do tensor networks?
 
-# Qi Yang
+I’m **Qi Yang**, a postdoctoral researcher at the University of Amsterdam. I study strongly correlated quantum systems.
 
-I build tensor-network methods that remove approximations long accepted in quantum many-body physics, and use the resulting precision to settle open physical questions. Transfer-matrix calculus keeps long-range interactions exact in infinite matrix product states; QR-accelerated iPEPS brings frustrated magnets and quantum spin liquids within reach of high-precision two-dimensional simulations.
+For me, the art is in the summation. I use transfer-matrix calculus to sum long-range interactions and QR decompositions to contract two-dimensional tensor networks.
 
-**Research:** iMPS and iPEPS, long-range criticality, quantum spin liquids, and efficient tensor-network contractions.
-
+[Email](mailto:q.yang2@uva.nl)
 [Google Scholar](https://t.ly/P9R_s)
 [GitHub](https://github.com/qiyang-ustc)
-[Email](mailto:q.yang2@uva.nl)
-[ORCID](https://orcid.org/0000-0002-7325-3100) [CV](/cv/) [CV (PDF)](/files/Qi_Yang_CV.pdf)
+[ORCID](https://orcid.org/0000-0002-7325-3100)
 
-## Recent
+## Recent work
 
-2026-12-16 · Talk
+16 Dec 2026
 
-### [Transfer-matrix calculus at TNSAA 2026, RIKEN R-CCS, Kobe](/talks/)
+### [Transfer-Matrix Calculus at TNSAA 2026 in Kobe](/talks/#tnsaa-2026)
 
-Contributed talk at Tensor Network States: Algorithms and Applications.
+14 Dec 2026
 
-2026-12-09 · Preprint
+### [Transfer-matrix calculus for the one-dimensional Schrödinger equation in the continuum](https://arxiv.org/abs/2612.22328)
 
-### [Long-range antiferromagnetic Ising chain: Ising criticality resolved for 1/4 ≤ σ ≤ 2](https://arxiv.org/abs/2612.14696)
+9 Dec 2026
 
-With Hong-Hao Tu, Youjin Deng, and Philippe Corboz. arXiv:2612.14696.
+### [Resolving the criticality of the long-range antiferromagnetic Ising chain](https://arxiv.org/abs/2612.14696)
 
-2026-12-04 · Talk
+4 Dec 2026
 
-### [Online seminar at the C. N. Yang Institute for Mathematics and Fundamental Physics](/talks/)
+### [Invited seminar at the C. N. Yang Institute for Mathematics and Fundamental Physics](/talks/#ising-2026)
 
-Resolving long-range antiferromagnetic Ising criticality via finite-size scaling in infinite systems.
-
-2026-11 · Preprint
+13 Nov 2026
 
 ### [Transfer-matrix calculus for infinite matrix product states](https://arxiv.org/abs/2611.18427)
 
-With Philippe Corboz. arXiv:2611.18427.
-
-## Selected publications
+## Research
 
 [All publications](/research/publications/)
 
-2026 · Preprint
+### Long-range interactions
 
-### [Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions](https://arxiv.org/abs/2612.14696)
+A spin can interact with every other spin in an infinite chain. I sum these interactions using a function of the transfer matrix, keeping the power law intact. For antiferromagnetic couplings that decay as 1/r^(1+σ), we found Ising criticality throughout the range we studied, from σ = 1/4 to σ = 2.
 
-**Qi Yang**, Hong-Hao Tu, Youjin Deng, Philippe Corboz. *arXiv:2612.14696 (2026).*
+- [Criticality of the long-range Ising chain](https://arxiv.org/abs/2612.14696)
 
-Finite-size scaling with infinite boundary conditions, combined with transfer-matrix calculus, shows that the critical point is described by the Ising conformal field theory from σ = 2 down to σ = 1/4, with critical fields up to three orders of magnitude more precise than in previous studies.
+  arXiv:2612.14696 (2026)
+- [Transfer-matrix calculus for iMPS](https://arxiv.org/abs/2611.18427)
 
-[arXiv](https://arxiv.org/abs/2612.14696) [PDF](https://arxiv.org/pdf/2612.14696)
+  arXiv:2611.18427 (2026)
+- [Transfer-matrix functions](https://arxiv.org/abs/2606.20522)
 
-2026 · Preprint
+  arXiv:2606.20522 (2026)
+- [transfer-matrix-imps](https://github.com/qiyang-ustc/transfer-matrix-imps)
 
-### [Transfer-Matrix Calculus for Infinite Matrix Product States](https://arxiv.org/abs/2611.18427)
+  Source code
 
-**Qi Yang**, Philippe Corboz. *arXiv:2611.18427 (2026).*
+### Quantum particles in the continuum
 
-A framework for infinite-MPS ground states, excitations, and variances that treats long-range interactions directly through transfer matrices.
+The distance between any two particles on a line is the sum of the gaps between successive particles. We use those gaps as variables to represent a continuum wave function with an infinite matrix product state. A single Laplace transform of the transfer matrix gives us the energy, correlations and real-frequency spectra.
 
-[arXiv](https://arxiv.org/abs/2611.18427) [PDF](https://arxiv.org/pdf/2611.18427)
+- [Continuum many-body Schrödinger equation](https://arxiv.org/abs/2612.22328)
 
-2026 · Preprint
+  arXiv:2612.22328 (2026)
 
-### [Transfer-matrix functions for algebraically decaying interactions in variational infinite matrix product states](https://arxiv.org/abs/2606.20522)
+### Frustrated quantum magnets
 
-**Qi Yang**. *arXiv:2606.20522 (2026).*
+QR decompositions speed up the contraction of two-dimensional tensor networks, while preconditioning improves their optimization. In higher-spin Kitaev models we found three distinct forms of bond order. For spin 3/2, dimer order coexists with topological order.
 
-Direct evaluation of algebraic interaction tails through iMPS transfer-matrix functions, without replacing the Hamiltonian by a finite sum of exponentials.
+- [Higher-spin Kitaev models](https://doi.org/10.1103/7q31-xxsd)
 
-[arXiv](https://arxiv.org/abs/2606.20522) [PDF](https://arxiv.org/pdf/2606.20522)
+  Physical Review Letters 137, 176502 (2026)
+- [QR-based contraction](https://doi.org/10.1103/ptls-kr9z)
 
-2026 · PRL
+  Physical Review B 113, L201106 (2026)
+- [Preconditioning](https://doi.org/10.1103/h396-yc28)
 
-### [Topological and Trivial Valence-Bond Orders in Higher-Spin Kitaev Models](https://doi.org/10.1103/7q31-xxsd)
+  Physical Review B 113, 125111 (2026)
+- [Honeycomb iPEPS](https://doi.org/10.1103/9gmp-byx8)
 
-Xing-Yu Zhang†, **Qi Yang**†, Philippe Corboz, Jutho Haegeman, Yuchi He. *Physical Review Letters 137, 176502 (2026).*
+  Physical Review B 113, 085109 (2026)
+- [QRCTM](https://github.com/qiyang-ustc/QRCTM)
 
-Cross-validated tensor-network calculations identify distinct plaquette, topological dimer, and nontopological dimer orders in higher-spin Kitaev models.
+  Source code
 
-[DOI](https://doi.org/10.1103/7q31-xxsd) [arXiv](https://arxiv.org/abs/2511.07415) [PDF](https://arxiv.org/pdf/2511.07415)
+## Software
 
-2026 · PRB
+Projects I maintain or contribute to.
 
-### [Efficient iPEPS simulation on the honeycomb lattice via QR-based corner transfer matrix renormalization group](https://doi.org/10.1103/9gmp-byx8)
+[transfer-matrix-imps](https://github.com/qiyang-ustc/transfer-matrix-imps)
 
-**Qi Yang**, Philippe Corboz. *Physical Review B 113, 085109 (2026).*
+Julia implementation of transfer-matrix functions for long-range iMPS calculations.
 
-A QR-based CTMRG method tailored to the honeycomb lattice resolves the gapless Kitaev spin liquid and its algebraic dimer correlations.
-
-[DOI](https://doi.org/10.1103/9gmp-byx8)
-
-† Equal contribution.
-
-## Research
-
-iMPS
-
-### Long-range systems
-
-Transfer-matrix calculus writes a long-range interaction as a function of the iMPS transfer matrix, so that ground states, excitations, and energy variances are computed with the exact interaction directly in the thermodynamic limit; the standard MPO approach is a special case. Combined with finite-size scaling with infinite boundary conditions, it shows that the long-range antiferromagnetic Ising chain is described by the Ising conformal field theory from σ = 2 down to σ = 1/4.
-
-iPEPS
-
-### Two-dimensional quantum matter
-
-QR-based CTMRG replaces costly decompositions in iPEPS contraction, with speedups of up to two orders of magnitude, and environment-based preconditioning stabilizes optimization. With these tools I study frustrated magnets and quantum spin liquids, including the coexistence of topological and valence-bond order in higher-spin Kitaev models.
-
-## Open-source software
-
-Personal projects and contributions to collaborative open-source software.
-
-### [QRCTM](https://github.com/qiyang-ustc/QRCTM)
+[QRCTM](https://github.com/qiyang-ustc/QRCTM)
 
 Reference implementation of QR-based CTMRG for efficient iPEPS contractions.
 
-### [omeinsum](https://github.com/qiyang-ustc/omeinsum)
+[omeinsum](https://github.com/qiyang-ustc/omeinsum)
 
-PyTorch tensor contractions with slicing, checkpointing, path optimization, and multi-GPU dispatch.
+PyTorch tensor contractions with checkpointing, slicing and multi-GPU execution.
 
-### [jaxctmrg](https://github.com/qiyang-ustc/jaxctmrg)
+[jaxctmrg](https://github.com/qiyang-ustc/jaxctmrg)
 
 Pedagogical CTMRG implementation with automatic differentiation in JAX.
 
-### [Gaussian-fPEPS](https://github.com/TensorBFS/Gaussian-fPEPS)
+[Gaussian-fPEPS](https://github.com/TensorBFS/Gaussian-fPEPS)
 
 Tools for translating Gaussian fermionic PEPS into generic fPEPS.
 
-### [varbench](https://github.com/varbench/varbench)
+[varbench](https://github.com/varbench/varbench)
 
 Collaborative benchmarks of variational methods for quantum many-body problems.
 
-### [TeneT.jl](https://github.com/XingyuZhang2018/TeneT.jl)
+[TeneT.jl](https://github.com/XingyuZhang2018/TeneT.jl)
 
 Julia library for two-dimensional infinite tensor networks.
 
 ## Notes
 
-[All notes](/blog/)
-
-2026-06-30
+30 Jun 2026
 
 ### [C++ in Computational Physics in the Era of LLM Agentic Coding](/blog/llm-agentic-coding-cpp-computational-physics/)
 
-Julia oracles, native C++ and CUDA kernels, and verification-driven optimization.
+How we checked optimized C++ and CUDA kernels against Julia reference implementations.
 
-2024-11-22
+22 Nov 2024
 
 ### [LMSVD and Beyond](/blog/lmsvd/)
 
-Low-rank approximations for nearby tensors in tensor-network calculations.
+Reusing information from one matrix decomposition to accelerate the next.
 
-2024-11-16
+16 Nov 2024
 
 ### [Why I use MkDocs to build my blog](/blog/mkdocs/)
 
-A short note on Markdown, mathematics, and documentation tooling.
+Publishing technical writing with Markdown and typeset mathematics.

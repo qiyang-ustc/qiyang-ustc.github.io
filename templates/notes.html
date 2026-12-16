@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% from 'shared.html' import note_list with context %}
+{% block content %}
+<div class="wrap inner">
+  <div class="page-head"><h1>Notes</h1></div>
+  <p class="lead">On numerical methods, scientific software and the tools I use.</p>
+  <div class="catalog">{{ note_list() }}</div>
+</div>
+{% endblock %}

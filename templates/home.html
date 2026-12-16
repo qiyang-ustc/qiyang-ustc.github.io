@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% from 'shared.html' import icon, contact, tools_list, note_list with context %}
+{% block content %}
+<section class="hero wrap">
+  <div class="intro">
+    <h1>How should we do tensor networks?</h1>
+    <p>I’m <strong>Qi Yang</strong>, a postdoctoral researcher at the University of Amsterdam. I study strongly correlated quantum systems.</p>
+    <p>For me, the art is in the summation. I use transfer-matrix calculus to sum long-range interactions and QR decompositions to contract two-dimensional tensor networks.</p>
+    {{ contact() }}
+  </div>
+  <figure class="diagram">
+    <div class="drawing" id="peps">{{ sheet|safe }}</div>
+    <div class="drawing" id="mps" hidden>{{ chain|safe }}</div>
+    <figcaption>
+      <div role="group" aria-label="Tensor network" class="toggle" hidden>
+        <button type="button" data-model="peps" aria-pressed="true" aria-controls="peps">iPEPS</button>
+        <button type="button" data-model="mps" aria-pressed="false" aria-controls="mps">iMPS</button>
+      </div>
+      <span id="caption" aria-live="polite">Four virtual bonds, one physical leg</span>
+    </figcaption>
+  </figure>
+</section>
+<section id="recent" class="news">
+  <div class="wrap split">
+    <h2>Recent work</h2>
+    <div class="timeline">
+      {% for item in d.recent %}
+      {% set href=papers[item.paper].url if item.paper is defined else '/talks/#'+item.talk %}
+      <article><time datetime="{{ item.date }}">{{ item.date|date }}</time>
+      <a href="{{ href }}">{{ item.label }}{% if item.paper is defined %}{{ icon('out') }}{% endif %}</a></article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section id="research" class="wrap split block">
+  <div><h2>Research</h2><a class="jump" href="/research/publications/">All publications</a></div>
+  <div id="publications">
+  {% for item in d.research %}
+    <article class="topic">
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.text|safe }}</p>
+      <ul class="related">
+      {% for key in item.papers %}{% set paper=papers[key] %}
+      <li><a href="{{ paper.url }}">{{ paper.short }}{{ icon('out') }}</a><span>{{ paper.citation }}</span></li>
+      {% endfor %}
+      {% if item.code is defined %}<li><a href="{{ tools[item.code].url }}">{{ icon('github') }} {{ item.code }}</a><span>Source code</span></li>{% endif %}
+      </ul>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+<section class="wrap split block" id="software">
+  <div><h2>Software</h2><p>Projects I maintain or contribute to.</p></div>{{ tools_list() }}
+</section>
+<section class="wrap split block" id="notes">
+  <h2>Notes</h2><div>{{ note_list() }}</div>
+</section>
+{% endblock %}

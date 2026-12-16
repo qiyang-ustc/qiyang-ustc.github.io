@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block head %}
+{% if note.slug in ['lmsvd','mkdocs'] %}
+<script>window.MathJax = { tex: { inlineMath: [["$", "$"], ["\\(", "\\)"]] } };</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" defer></script>
+{% endif %}
+{% endblock %}
+{% block content %}
+<article class="wrap article">
+  <a href="/blog/" class="jump">All notes</a>
+  {% include 'notes/'+note.slug+'.html' %}
+</article>
+{% endblock %}

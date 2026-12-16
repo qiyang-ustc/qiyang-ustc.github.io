@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% from "shared.html" import pdf, publication, talk, tools_list with context %}
+{% macro rows(items) %}
+{% for when,title,detail in items %}
+<div class="entry"><div class="date">{{ when }}</div><div><h3>{{ title }}</h3><p>{{ detail }}</p></div></div>
+{% endfor %}
+{% endmacro %}
+{% block content %}
+<div class="wrap inner vitae">
+  <div class="page-head"><h1>Qi Yang, Ph.D.</h1>{{ pdf('Download CV','Qi_Yang_CV') }}</div>
+  <p class="lead">Postdoctoral researcher at the University of Amsterdam</p>
+  <div class="jumplist"><a href="mailto:{{ email }}">{{ email }}</a><a href="{{ orcid }}">ORCID</a><a href="{{ scholar }}">Google Scholar</a><a href="{{ profile }}">GitHub</a></div>
+  <p class="updated">Updated {{ d.updated }}</p>
+  <div class="cv-layout">
+    <nav aria-label="CV sections">
+    {% for id,title in [('research','Research'),('appointments','Appointments and education'),('publications','Publications'),('funding','Computing grants'),('mentoring','Mentoring'),('software','Software'),('expertise','Technical expertise'),('talks','Talks'),('awards','Awards'),('references','Academic references')] %}
+    <a href="#{{ id }}">{{ title }}</a>
+    {% endfor %}
+    </nav>
+    <div>
+      <section id="research"><h2>Research</h2>{% for text in d.profile %}<p>{{ text }}</p>{% endfor %}</section>
+      <section id="appointments"><h2>Appointments and education</h2>{{ rows(d.appointments) }}</section>
+      <section id="publications"><h2>Publications</h2>
+        <p>{{ journals|length }} articles and {{ preprints|length }} preprints. † Equal contribution.</p>
+        <div class="jumplist"><a href="/research/publications/">Search papers</a><a href="/files/Qi_Yang_Publication_List.pdf">Publication list (PDF)</a></div>
+        {% for p in d.publications %}{{ publication(p,true) }}{% endfor %}
+      </section>
+      <section id="funding"><h2>EuroHPC computing allocations</h2><p>Principal investigator for the following projects.</p>{{ rows(d.funding) }}</section>
+      <section id="mentoring"><h2>Supervision and mentoring</h2>
+        <p>Joint supervision with Philippe Corboz at the University of Amsterdam.</p>{{ rows(d.mentoring) }}</section>
+      <section id="software"><h2>Open-source software</h2>{{ tools_list() }}</section>
+      <section id="expertise"><h2>Technical expertise</h2>
+        <p>I work with iMPS, iPEPS, CTMRG, Monte Carlo and variational methods. My numerical work involves Krylov methods, preconditioning, automatic differentiation and GPU programming. I run parallel calculations on clusters using Slurm.</p>
+      </section>
+      <section id="talks"><h2>Talks and lectures</h2>
+        {% for t in d.talks %}{{ talk(t,true) }}{% endfor %}
+      </section>
+      <section id="awards"><h2>Awards and scholarships</h2>
+        {% for year,item in d.awards %}<div class="entry"><span class="date">{{ year }}</span><div>{{ item }}</div></div>{% endfor %}
+      </section>
+      <section id="references"><h2>Academic references</h2>
+        {{ rows([('Postdoctoral supervisor','Philippe Corboz','University of Amsterdam'),('Ph.D. advisor','Lei Wang','Institute of Physics, Chinese Academy of Sciences'),('Collaborator','Hong-Hao Tu','LMU Munich')]) }}
+      </section>
+    </div>
+  </div>
+</div>
+{% endblock %}

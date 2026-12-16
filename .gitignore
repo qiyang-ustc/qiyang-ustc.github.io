@@ -3,3 +3,4 @@ site/
 .DS_Store
 .superpowers/
 /tmp/pdfs/
+__pycache__/

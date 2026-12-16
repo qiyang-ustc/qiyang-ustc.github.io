@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% from 'shared.html' import icon with context %}
+{% block content %}
+<div class="wrap inner">
+  <div class="page-head"><h1>Posters</h1></div>
+  <div class="posters">{% for p in d.posters %}
+    <a href="/poster/{{ p.file }}.pdf" class="poster">
+      <div><img alt="" src="/assets/{{ p.file }}.jpg"></div>
+      <span>{{ p.venue }} {{ p.year }}</span>
+      <h2>{{ p.title }}</h2><span class="jump">View PDF {{ icon('out') }}</span>
+    </a>
+  {% endfor %}</div>
+</div>
+{% endblock %}

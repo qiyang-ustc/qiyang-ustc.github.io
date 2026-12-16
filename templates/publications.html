@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from 'shared.html' import publication, pdf, icon with context %}
+{% block content %}
+<div class="wrap inner">
+  <div class="page-head"><h1>Publications</h1>{{ pdf('Publication list','Qi_Yang_Publication_List') }}</div>
+  <p class="lead">{{ journals|length }} peer-reviewed articles and {{ preprints|length }} preprints. <span>† Equal contribution.</span></p>
+  <div class="finder" hidden>
+    <div class="filters" role="group" aria-label="Publication type">
+      <button type="button" aria-pressed="true" data-filter="all">All</button>
+      <button type="button" aria-pressed="false" data-filter="preprints">Preprints</button>
+      <button type="button" aria-pressed="false" data-filter="journal-articles">Journal articles</button>
+    </div>
+    <label class="search">{{ icon('search') }}<input type="search" aria-label="Search publications" placeholder="Title, author, year or DOI"></label>
+  </div>
+  <div role="status" class="status"></div>
+  {% for id,name,items in [('preprints','Preprints',preprints),('journal-articles','Journal articles',journals)] %}
+  <section class="catalog" id="{{ id }}">
+    <h2>{{ name }}</h2>
+    {% for paper in items %}{{ publication(paper) }}{% endfor %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

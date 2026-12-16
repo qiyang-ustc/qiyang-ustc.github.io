@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="author" content="Qi Yang">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:type" content="{{ 'article' if note is defined else 'website' }}">
+  {% if path != '/404.html' %}
+  <link rel="canonical" href="https://qiyang-ustc.github.io{{ path }}">
+  {% endif %}
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v={{ version }}">
+  <script src="/assets/site.js?v={{ version }}" defer></script>
+  {% block head %}{% endblock %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap mast">
+    <a href="/" class="brand"><img src="/assets/favicon.svg" alt="" width="38" height="38">Qi Yang</a>
+    <button type="button" class="nav-toggle" aria-controls="navigation" aria-expanded="false" hidden>
+      <span>Menu</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 6H19M1 14H19"/></svg>
+    </button>
+    <nav class="nav-links" id="navigation" aria-label="Main">
+    {% for label,href in nav %}
+      <a href="{{ href }}"{% if active==href %} aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  {% block content %}{% endblock %}
+</main>
+<footer class="wrap">
+  <div><a href="/" class="signature">Qi Yang</a><span>University of Amsterdam</span></div>
+  <div><a href="mailto:{{ email }}">{{ email }}</a><a href="{{ profile }}">GitHub</a><a href="{{ scholar }}">Scholar</a><a href="{{ orcid }}">ORCID</a></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% from 'shared.html' import talk with context %}
+{% block content %}
+<div class="wrap inner">
+  <div class="page-head"><h1>Talks</h1></div>
+  <div class="jumplist"><a href="#contributed">Contributed talks</a><a href="#invited">Invited talks and lectures</a><a href="/posters/">Posters</a></div>
+  {% for id,name in [('contributed','Contributed talks'),('invited','Invited talks and lectures')] %}
+  <section id="{{ id }}" class="catalog">
+    <h2>{{ name }}</h2>
+    {% for t in d.talks if t.category==id %}{{ talk(t) }}{% endfor %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

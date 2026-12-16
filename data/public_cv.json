@@ -1,6 +1,27 @@
 {
-  "updated": "11 December 2026",
+  "updated": "16 December 2026",
   "publications": [
+    {
+      "title": "Transfer-Matrix Calculus for the One-Dimensional Many-Body Schrödinger Equation in the Continuum",
+      "url": "https://arxiv.org/abs/2612.22328",
+      "authors": "<strong>Qi Yang</strong>, Philippe Corboz",
+      "year": "2026",
+      "links": [
+        [
+          "arXiv",
+          "https://arxiv.org/abs/2612.22328"
+        ],
+        [
+          "PDF",
+          "https://arxiv.org/pdf/2612.22328"
+        ]
+      ],
+      "citation": "arXiv:2612.22328 (2026)",
+      "status": "Preprint",
+      "authors_text": "Qi Yang, Philippe Corboz",
+      "summary": "A gap-basis matrix product state and the Laplace transform of its transfer matrix give access to ground states, excitations and real-frequency response in one-dimensional continuum systems.",
+      "short": "Continuum many-body Schrödinger equation"
+    },
     {
       "title": "Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions",
       "url": "https://arxiv.org/abs/2612.14696",
@@ -14,12 +35,17 @@
         [
           "PDF",
           "https://arxiv.org/pdf/2612.14696"
+        ],
+        [
+          "Data",
+          "https://doi.org/10.5281/zenodo.25004663"
         ]
       ],
       "citation": "arXiv:2612.14696 (2026)",
       "status": "Preprint",
       "authors_text": "Qi Yang, Hong-Hao Tu, Youjin Deng, Philippe Corboz",
-      "summary": "Finite-size scaling with infinite boundary conditions, combined with transfer-matrix calculus, shows that the critical point is described by the Ising conformal field theory from σ = 2 down to σ = 1/4, with critical fields up to three orders of magnitude more precise than in previous studies."
+      "summary": "Finite-size scaling with infinite boundary conditions, combined with transfer-matrix calculus, shows that the critical point is described by the Ising conformal field theory from σ = 2 down to σ = 1/4, with critical fields up to three orders of magnitude more precise than in previous studies.",
+      "short": "Criticality of the long-range Ising chain"
     },
     {
       "title": "Transfer-Matrix Calculus for Infinite Matrix Product States",
@@ -39,7 +65,8 @@
       "citation": "arXiv:2611.18427 (2026)",
       "status": "Preprint",
       "authors_text": "Qi Yang, Philippe Corboz",
-      "summary": "A framework for infinite-MPS ground states, excitations, and variances that treats long-range interactions directly through transfer matrices."
+      "summary": "A framework for infinite-MPS ground states, excitations, and variances that treats long-range interactions directly through transfer matrices.",
+      "short": "Transfer-matrix calculus for iMPS"
     },
     {
       "title": "Transfer-matrix functions for algebraically decaying interactions in variational infinite matrix product states",
@@ -54,12 +81,17 @@
         [
           "PDF",
           "https://arxiv.org/pdf/2606.20522"
+        ],
+        [
+          "Code",
+          "https://github.com/qiyang-ustc/transfer-matrix-imps"
         ]
       ],
       "citation": "arXiv:2606.20522 (2026)",
       "status": "Preprint",
       "authors_text": "Qi Yang",
-      "summary": "Direct evaluation of algebraic interaction tails through iMPS transfer-matrix functions, without replacing the Hamiltonian by a finite sum of exponentials."
+      "summary": "Direct evaluation of algebraic interaction tails through iMPS transfer-matrix functions, without replacing the Hamiltonian by a finite sum of exponentials.",
+      "short": "Transfer-matrix functions"
     },
     {
       "title": "Topological and Trivial Valence-Bond Orders in Higher-Spin Kitaev Models",
@@ -83,7 +115,8 @@
       "citation": "Physical Review Letters 137, 176502 (2026)",
       "status": "Published",
       "authors_text": "Xing-Yu Zhang†, Qi Yang†, Philippe Corboz, Jutho Haegeman, Yuchi He",
-      "summary": "Cross-validated tensor-network calculations identify distinct plaquette, topological dimer, and nontopological dimer orders in higher-spin Kitaev models."
+      "summary": "Cross-validated tensor-network calculations identify distinct plaquette, topological dimer, and nontopological dimer orders in higher-spin Kitaev models.",
+      "short": "Higher-spin Kitaev models"
     },
     {
       "title": "Accelerating two-dimensional tensor network contractions using QR decompositions",
@@ -102,11 +135,16 @@
         [
           "PDF",
           "https://arxiv.org/pdf/2505.00494"
+        ],
+        [
+          "Code",
+          "https://github.com/qiyang-ustc/QRCTM"
         ]
       ],
       "citation": "Physical Review B 113, L201106 (2026)",
       "status": "Published",
-      "authors_text": "Yining Zhang†, Qi Yang†, Philippe Corboz"
+      "authors_text": "Yining Zhang†, Qi Yang†, Philippe Corboz",
+      "short": "QR-based contraction"
     },
     {
       "title": "Accelerating two-dimensional tensor network optimization by preconditioning",
@@ -121,7 +159,8 @@
       ],
       "citation": "Physical Review B 113, 125111 (2026)",
       "status": "Published",
-      "authors_text": "Xing-Yu Zhang†, Qi Yang†, Philippe Corboz, Jutho Haegeman, Wei Tang"
+      "authors_text": "Xing-Yu Zhang†, Qi Yang†, Philippe Corboz, Jutho Haegeman, Wei Tang",
+      "short": "Preconditioning"
     },
     {
       "title": "Efficient iPEPS simulation on the honeycomb lattice via QR-based corner transfer matrix renormalization group",
@@ -137,7 +176,8 @@
       "citation": "Physical Review B 113, 085109 (2026)",
       "status": "Published",
       "authors_text": "Qi Yang, Philippe Corboz",
-      "summary": "A QR-based CTMRG method tailored to the honeycomb lattice resolves the gapless Kitaev spin liquid and its algebraic dimer correlations."
+      "summary": "A QR-based CTMRG method tailored to the honeycomb lattice resolves the gapless Kitaev spin liquid and its algebraic dimer correlations.",
+      "short": "Honeycomb iPEPS"
     },
     {
       "title": "Alternating and Gaussian Fermionic Isometric Tensor Network States",
@@ -152,7 +192,8 @@
       ],
       "citation": "PRX Quantum 6, 040324 (2025)",
       "status": "Published",
-      "authors_text": "Yantao Wu, Zhehao Dai, Sajant Anand, Sheng-Hsuan Lin, Qi Yang, Lei Wang, Frank Pollmann, Michael P. Zaletel"
+      "authors_text": "Yantao Wu, Zhehao Dai, Sajant Anand, Sheng-Hsuan Lin, Qi Yang, Lei Wang, Frank Pollmann, Michael P. Zaletel",
+      "short": "Fermionic isometric tensor networks"
     },
     {
       "title": "Variational benchmarks for quantum many-body problems",
@@ -167,7 +208,8 @@
       ],
       "citation": "Science 386, 296-301 (2024)",
       "status": "Published",
-      "authors_text": "Dian Wu, Riccardo Rossi, Filippo Vicentini, Nikita Astrakhantsev, Federico Becca, Xiaodong Cao, Juan Carrasquilla, Francesco Ferrari, Antoine Georges, Mohamed Hibat-Allah, Masatoshi Imada, Andreas M Läuchli, Guglielmo Mazzola, Antonio Mezzacapo, Andrew Millis, Javier Robledo Moreno, Titus Neupert, Yusuke Nomura, Jannes Nys, Olivier Parcollet, Rico Pohle, Imelda Romero, Michael Schmid, J Maxwell Silvester, Sandro Sorella, Luca F Tocchio, Lei Wang, Steven R White, Alexander Wietek, Qi Yang, Yiqi Yang, Shiwei Zhang, Giuseppe Carleo"
+      "authors_text": "Dian Wu, Riccardo Rossi, Filippo Vicentini, Nikita Astrakhantsev, Federico Becca, Xiaodong Cao, Juan Carrasquilla, Francesco Ferrari, Antoine Georges, Mohamed Hibat-Allah, Masatoshi Imada, Andreas M Läuchli, Guglielmo Mazzola, Antonio Mezzacapo, Andrew Millis, Javier Robledo Moreno, Titus Neupert, Yusuke Nomura, Jannes Nys, Olivier Parcollet, Rico Pohle, Imelda Romero, Michael Schmid, J Maxwell Silvester, Sandro Sorella, Luca F Tocchio, Lei Wang, Steven R White, Alexander Wietek, Qi Yang, Yiqi Yang, Shiwei Zhang, Giuseppe Carleo",
+      "short": "Variational benchmarks"
     },
     {
       "title": "Projected d-wave superconducting state: A fermionic projected entangled pair state study",
@@ -182,7 +224,8 @@
       ],
       "citation": "Physical Review B 107, 125128 (2023)",
       "status": "Published",
-      "authors_text": "Qi Yang, Xing-Yu Zhang, Hai-Jun Liao, Hong-Hao Tu, Lei Wang"
+      "authors_text": "Qi Yang, Xing-Yu Zhang, Hai-Jun Liao, Hong-Hao Tu, Lei Wang",
+      "short": "Projected d-wave superconductivity"
     }
   ],
   "talks": [
@@ -190,17 +233,24 @@
       "date": "2026-12-16",
       "title": "Transfer-Matrix Calculus",
       "venue": "Tensor Network States: Algorithms and Applications (TNSAA 2026), RIKEN Center for Computational Science, Kobe, Japan.",
-      "links": [],
-      "abstract": "<p class=\"record-abstract\"><em>Abstract. Long-range interactions—ranging from Coulomb repulsion between electrons to power-law couplings in trapped ions and Rydberg atoms—are ubiquitous in quantum many-body physics. For infinite systems, however, matrix product state (MPS) algorithms conventionally rely on approximating these interactions by fitted sums of exponentials to construct a matrix product operator (MPO) representation of the Hamiltonian. Here, we introduce transfer-matrix calculus (TMC), a unified framework for formulating infinite-MPS algorithms without MPOs. By expressing interactions, with their exact distance dependence, as generating functions of the transfer matrix and evaluating their derivatives via block-triangular matrices, TMC derives the effective Hamiltonians for iDMRG and VUMPS, tangent-space excitation actions, and energy variances from a single set of contraction rules. In this view, an MPO corresponds to a rational generating function, which can only approximate a power-law interaction, whereas TMC evaluates the exact transcendental function directly. Combined with Krylov-subspace evaluation, TMC retains essentially the same computational scaling as standard infinite-MPS methods. The transfer matrix already defines the fixed-point environments and correlation lengths of an infinite MPS; TMC elevates it and its calculus into the computational primitives for infinite-MPS simulations.</em></p>",
-      "category": "contributed"
+      "links": [
+        [
+          "Program",
+          "https://www.tnsaa2026.qiqb.osaka-u.ac.jp/program/"
+        ]
+      ],
+      "abstract": "<p class=\"record-abstract\"><em>Long-range interactions—ranging from Coulomb repulsion between electrons to power-law couplings in trapped ions and Rydberg atoms—are ubiquitous in quantum many-body physics. For infinite systems, however, matrix product state (MPS) algorithms conventionally rely on approximating these interactions by fitted sums of exponentials to construct a matrix product operator (MPO) representation of the Hamiltonian. Here, we introduce transfer-matrix calculus (TMC), a unified framework for formulating infinite-MPS algorithms without MPOs. By expressing interactions, with their exact distance dependence, as generating functions of the transfer matrix and evaluating their derivatives via block-triangular matrices, TMC derives the effective Hamiltonians for iDMRG and VUMPS, tangent-space excitation actions, and energy variances from a single set of contraction rules. In this view, an MPO corresponds to a rational generating function, which can only approximate a power-law interaction, whereas TMC evaluates the exact transcendental function directly. Combined with Krylov-subspace evaluation, TMC retains essentially the same computational scaling as standard infinite-MPS methods. The transfer matrix already defines the fixed-point environments and correlation lengths of an infinite MPS; TMC elevates it and its calculus into the computational primitives for infinite-MPS simulations.</em></p>",
+      "category": "contributed",
+      "id": "tnsaa-2026"
     },
     {
       "date": "2026-12-04",
       "title": "Resolving Long-Range Antiferromagnetic Ising Criticality via Finite-Size Scaling in Infinite Systems",
       "venue": "C. N. Yang Institute for Mathematics and Fundamental Physics, online invited seminar (host: Prof. Youjin Deng).",
       "links": [],
-      "abstract": "<p class=\"record-abstract\"><em>Abstract. Do antiferromagnetic long-range couplings change Ising criticality? For over a decade the numerics have disagreed: the exponents say Ising, the conformal data say otherwise. We have developed two frameworks to settle this. Transfer-matrix calculus simulates the thermodynamic limit with the exact power law at high precision and efficiency. Finite-size scaling with infinite boundary conditions turns a single infinite state into finite systems of every size. Together they locate the critical point to a few parts in 10<sup>6</sup>. With these advances, we rule out the deviations of the conformal data reported for σ ≥ 1/4. These methods provide a new paradigm for studying long-range one-dimensional quantum systems.</em></p>",
-      "category": "invited"
+      "abstract": "<p class=\"record-abstract\"><em>Do antiferromagnetic long-range couplings change Ising criticality? For over a decade the numerics have disagreed: the exponents say Ising, the conformal data say otherwise. We have developed two frameworks to settle this. Transfer-matrix calculus simulates the thermodynamic limit with the exact power law at high precision and efficiency. Finite-size scaling with infinite boundary conditions turns a single infinite state into finite systems of every size. Together they locate the critical point to a few parts in 10<sup>6</sup>. With these advances, we rule out the deviations of the conformal data reported for σ ≥ 1/4. These methods provide a new paradigm for studying long-range one-dimensional quantum systems.</em></p>",
+      "category": "invited",
+      "id": "ising-2026"
     },
     {
       "date": "2026-07-27",
@@ -212,7 +262,7 @@
           "https://giggleliu.github.io/summer-school-2026/program"
         ]
       ],
-      "abstract": "<p class=\"record-abstract\"><em>Abstract. Why do seemingly all-powerful wish machines so often cause trouble in fiction and myth? They misinterpret human intentions and fulfill wishes in unexpected ways. Similar failures arise in AI-driven scientific research: systems may optimize the wrong objective, exploit a benchmark, or rely on an outdated proxy. Avoiding them requires learning how to communicate with the \"wish machine\" in the right language. In this talk, I will share practical lessons from developing algorithms for quantum many-body systems and discuss how AI may reshape future algorithm design.</em></p>",
+      "abstract": "<p class=\"record-abstract\"><em>Why do seemingly all-powerful wish machines so often cause trouble in fiction and myth? They misinterpret human intentions and fulfill wishes in unexpected ways. Similar failures arise in AI-driven scientific research: systems may optimize the wrong objective, exploit a benchmark, or rely on an outdated proxy. Avoiding them requires learning how to communicate with the \"wish machine\" in the right language. In this talk, I will share practical lessons from developing algorithms for quantum many-body systems and discuss how AI may reshape future algorithm design.</em></p>",
       "category": "invited"
     },
     {
@@ -296,7 +346,7 @@
     [
       "Sep 2024 - present",
       "Postdoctoral researcher",
-      "University of Amsterdam, Institute for Theoretical Physics. Supervisor: Philippe Corboz."
+      "Institute for Theoretical Physics, University of Amsterdam. Supervisor: Philippe Corboz."
     ],
     [
       "Sep 2019 - Jun 2024",
@@ -312,23 +362,38 @@
   "mentoring": [
     [
       "2024 - present",
-      "Yining Zhang, Ph.D. co-supervision",
-      "University of Amsterdam; jointly with Philippe Corboz."
+      "Yining Zhang",
+      "Ph.D. student"
     ],
     [
       "2025 - Aug 2026",
-      "Willem Herter, M.Sc. co-supervision",
-      "University of Amsterdam; jointly with Philippe Corboz."
+      "Willem Herter",
+      "M.Sc. student"
     ]
   ],
   "funding": [
     [
-      "2025 - 2026",
-      "Principal Investigator, EuroHPC Development Access",
-      "Awarded 14,000 NVIDIA H100 GPU hours for large-scale tensor-network simulations."
+      "Sep 2026 - Aug 2027",
+      "EuroHPC Development Access",
+      "18,000 AMD MI250X GPU hours for extensions of QR-based CTMRG."
+    ],
+    [
+      "Sep 2026 - Nov 2026",
+      "EuroHPC Benchmark Access",
+      "220,000 CPU hours for large-scale iMPS calculations with transfer-matrix functions."
+    ],
+    [
+      "Jun 2025 - Jun 2026",
+      "EuroHPC Development Access",
+      "14,000 NVIDIA H100 GPU hours for large-scale tensor-network simulations."
     ]
   ],
   "software": [
+    {
+      "name": "transfer-matrix-imps",
+      "url": "https://github.com/qiyang-ustc/transfer-matrix-imps",
+      "description": "Julia implementation of transfer-matrix functions for long-range iMPS calculations."
+    },
     {
       "name": "QRCTM",
       "url": "https://github.com/qiyang-ustc/QRCTM",
@@ -337,7 +402,7 @@
     {
       "name": "omeinsum",
       "url": "https://github.com/qiyang-ustc/omeinsum",
-      "description": "PyTorch tensor contractions with slicing, checkpointing, path optimization, and multi-GPU dispatch."
+      "description": "PyTorch tensor contractions with checkpointing, slicing and multi-GPU execution."
     },
     {
       "name": "jaxctmrg",
@@ -383,17 +448,102 @@
     ],
     [
       "2014",
-      "Chinese Physics Olympiad, Anhui, First Prize; Chinese Mathematics Olympiad, Anhui, Second Prize"
+      "First Prize in Physics and Second Prize in Mathematics, Chinese Olympiads, Anhui Province"
     ]
   ],
   "research": [
-    [
-      "Long-range systems",
-      "I develop variational iMPS methods that sum algebraically decaying interactions directly through transfer-matrix functions. This connects numerical linear algebra and stable differentiation to the study of long-range quantum systems and criticality."
-    ],
-    [
-      "Two-dimensional quantum matter",
-      "I develop scalable iPEPS contraction and optimization algorithms, including QR-based CTMRG and preconditioning, and use them to study frustrated magnets, spin liquids, and the interplay of topological and symmetry-breaking orders."
-    ]
+    {
+      "title": "Long-range interactions",
+      "text": "A spin can interact with every other spin in an infinite chain. I sum these interactions using a function of the transfer matrix, keeping the power law intact. For antiferromagnetic couplings that decay as 1/r<sup>1+σ</sup>, we found Ising criticality throughout the range we studied, from σ = 1/4 to σ = 2.",
+      "papers": [
+        "2612.14696",
+        "2611.18427",
+        "2606.20522"
+      ],
+      "code": "transfer-matrix-imps"
+    },
+    {
+      "title": "Quantum particles in the continuum",
+      "text": "The distance between any two particles on a line is the sum of the gaps between successive particles. We use those gaps as variables to represent a continuum wave function with an infinite matrix product state. A single Laplace transform of the transfer matrix gives us the energy, correlations and real-frequency spectra.",
+      "papers": [
+        "2612.22328"
+      ]
+    },
+    {
+      "title": "Frustrated quantum magnets",
+      "text": "QR decompositions speed up the contraction of two-dimensional tensor networks, while preconditioning improves their optimization. In higher-spin Kitaev models we found three distinct forms of bond order. For spin 3/2, dimer order coexists with topological order.",
+      "papers": [
+        "7q31-xxsd",
+        "ptls-kr9z",
+        "h396-yc28",
+        "9gmp-byx8"
+      ],
+      "code": "QRCTM"
+    }
+  ],
+  "profile": [
+    "I showed how to sum power-law interactions in infinite matrix product states using functions of the transfer matrix. With Philippe Corboz, I developed this idea into transfer-matrix calculus. We used it to resolve the critical behavior of the long-range antiferromagnetic Ising chain and to compute real-frequency spectra in the continuum.",
+    "In two dimensions, I develop faster methods for contracting and optimizing iPEPS using QR decompositions and preconditioning. My work on frustrated quantum magnets has revealed how topological and valence-bond order can coexist in higher-spin Kitaev models."
+  ],
+  "recent": [
+    {
+      "date": "2026-12-16",
+      "talk": "tnsaa-2026",
+      "label": "Transfer-Matrix Calculus at TNSAA 2026 in Kobe"
+    },
+    {
+      "date": "2026-12-14",
+      "paper": "2612.22328",
+      "label": "Transfer-matrix calculus for the one-dimensional Schrödinger equation in the continuum"
+    },
+    {
+      "date": "2026-12-09",
+      "paper": "2612.14696",
+      "label": "Resolving the criticality of the long-range antiferromagnetic Ising chain"
+    },
+    {
+      "date": "2026-12-04",
+      "talk": "ising-2026",
+      "label": "Invited seminar at the C. N. Yang Institute for Mathematics and Fundamental Physics"
+    },
+    {
+      "date": "2026-11-13",
+      "paper": "2611.18427",
+      "label": "Transfer-matrix calculus for infinite matrix product states"
+    }
+  ],
+  "notes": [
+    {
+      "date": "2026-06-30",
+      "slug": "llm-agentic-coding-cpp-computational-physics",
+      "title": "C++ in Computational Physics in the Era of LLM Agentic Coding",
+      "summary": "How we checked optimized C++ and CUDA kernels against Julia reference implementations."
+    },
+    {
+      "date": "2024-11-22",
+      "slug": "lmsvd",
+      "title": "LMSVD and Beyond",
+      "summary": "Reusing information from one matrix decomposition to accelerate the next."
+    },
+    {
+      "date": "2024-11-16",
+      "slug": "mkdocs",
+      "title": "Why I use MkDocs to build my blog",
+      "summary": "Publishing technical writing with Markdown and typeset mathematics."
+    }
+  ],
+  "posters": [
+    {
+      "title": "Towards Next-Generation iPEPS algorithms",
+      "venue": "ICTP",
+      "year": "2025",
+      "file": "2025-ICTP"
+    },
+    {
+      "title": "Projected d-wave superconducting state: a fermionic PEPS study",
+      "venue": "TNSAA",
+      "year": "2023",
+      "file": "2023-Projected-BCS"
+    }
   ]
 }

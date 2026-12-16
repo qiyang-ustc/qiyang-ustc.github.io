@@ -1,0 +1,34 @@
+<p class="section-kicker">2024-11-22 / Qi Yang, Philippe Corboz</p>
+      <h1>LMSVD and Beyond</h1>
+      <p>
+        LMSVD, or limited memory SVD, is a truncated SVD algorithm with practical value in tensor-network calculations. This note records a few ways to make it more useful when the sequence of matrices changes smoothly from one tensor-network iteration to the next.
+      </p>
+
+      <h2>Basics of LMSVD</h2>
+      <p>
+        LMSVD is built around two ideas. Partially reorthogonalization, derived from <a href="http://sun.stanford.edu/~rmunk/PROPACK/">PROPACK</a>, keeps orthogonalization costs controlled. LOBPCG applies block optimization to the SVD subproblem, such as finding the leading $k$ eigenvectors of $A^T A$ where $A = U S V^\dagger$.
+      </p>
+      <p>
+        In tensor networks, the same contraction or truncation problem often appears repeatedly with only small changes. If $A_i = U_i S_i V_i^\dagger$ and $A_{i+1}$ is nearby, previous Krylov information should not be thrown away.
+      </p>
+
+      <h2>Two acceleration ideas</h2>
+      <ol>
+        <li><strong>Krylov space initialization.</strong> Initialize the Krylov space through the <code>initY</code> parameter. For nearby matrices, the natural initialization is $Y = V$.</li>
+        <li><strong>Guard vector recycling.</strong> LMSVD uses guard vectors to compute the leading $k$ eigenvectors accurately. Instead of discarding the enlarged $(k + g)$-dimensional space after an iteration, recycle it into the next one.</li>
+      </ol>
+
+      <h2>Benchmarks</h2>
+      <figure>
+        <img src="/blog/asset/lmsvd/bench_2DIsing.png" alt="Classical 2D Ising model LMSVD benchmark">
+        <figcaption>Classical 2D Ising model benchmark. The minimum iteration count can dominate when the bulk tensor has small bond dimension.</figcaption>
+      </figure>
+      <figure>
+        <img src="/blog/asset/lmsvd/bench_Q5potts.png" alt="Classical q=5 vector Potts model LMSVD benchmark">
+        <figcaption>Classical q=5 vector Potts model benchmark. The optimized LMSVD path improves performance, though the gain is modest here.</figcaption>
+      </figure>
+
+      <h2>Outlook</h2>
+      <p>
+        The next useful checks are quantum bulk tensors and lower-level LMSVD source changes that reduce the minimum iteration requirement. A randomized one-iteration SVD can be faster, but the accuracy tradeoff needs to be tracked explicitly.
+      </p>

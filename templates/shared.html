@@ -1,0 +1,62 @@
+{% macro icon(id) -%}
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+{% if id=='email' %}<rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/>
+{% elif id=='download' %}<path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/>
+{% elif id=='scholar' %}<path d="M1 9 12 3l11 6-11 6ZM5 12v5q7 6 14 0v-5M22 10v7"/>
+{% elif id=='github' %}<path d="M9 21.5v-3q0-1.3.6-2c-4.8-.4-6-2.8-6-6 0-1.5.4-2.5 1.3-3.6C4.5 5.5 4.5 4 5 3c1.2 0 2.7.6 4 1.4a13 13 0 0 1 6 0C16.3 3.6 17.8 3 19 3c.5 1 .5 2.5.1 3.9.9 1.1 1.3 2.1 1.3 3.6 0 3.2-1.2 5.6-6 6q.6.7.6 2v3M9 20c-5.2 1.5-4-2.8-6.8-3.2"/>
+{% elif id=='orcid' %}<circle cx="12" cy="12" r="10.3"/><path d="M7.5 10v6.5M7.5 7.4v.1M11 7.5v9h2.6a4.5 4.5 0 0 0 0-9Z"/>
+{% elif id=='search' %}<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>
+{% elif id=='out' %}<path d="M6 18 18 6H7m11 0v11"/>
+{% endif %}</svg>
+{%- endmacro %}
+{% macro pdf(label,url) -%}
+<a class="download" href="/files/{{ url }}.pdf" download>{{ icon('download') }}{{ label }}</a>
+{%- endmacro %}
+{% macro contact() %}
+<div class="contact">
+  <a href="mailto:{{ email }}">{{ icon('email') }}Email</a>
+  <a href="{{ scholar }}">{{ icon('scholar') }}Google Scholar</a>
+  <a href="{{ profile }}">{{ icon('github') }}GitHub</a>
+  <a href="{{ orcid }}">{{ icon('orcid') }}ORCID</a>
+</div>
+{% endmacro %}
+{% macro tools_list() %}
+<div class="tools">
+{% for item in d.software %}
+<div><h3><a href="{{ item.url }}">{{ item.name }}{{ icon('out') }}</a></h3><p>{{ item.description }}</p></div>
+{% endfor %}
+</div>
+{% endmacro %}
+{% macro note_list() %}
+{% for n in d.notes %}
+<article class="entry"><time datetime="{{ n.date }}">{{ n.date|date }}</time>
+<div><h3><a href="/blog/{{ n.slug }}/">{{ n.title }}</a></h3><p>{{ n.summary }}</p></div></article>
+{% endfor %}
+{% endmacro %}
+{% macro talk(t, compact=false) %}
+<article class="entry talk"{% if t.id is defined %} id="{{ t.id }}"{% endif %}>
+  <div class="date">{{ t.date|date }}{% if compact %}<small>{{ t.category|capitalize }}</small>{% endif %}</div>
+  <div><h3>{{ t.title }}</h3><p>{{ t.venue }}</p>
+  {% if not compact and t.abstract %}<details><summary>Abstract</summary>{{ t.abstract|safe }}</details>{% endif %}
+  {% if t.links %}<div class="actions">{% for label,url in t.links %}<a href="{{ url }}">{{ label }}{{ icon('out') }}</a>{% endfor %}</div>{% endif %}
+  </div>
+</article>
+{% endmacro %}
+{% macro publication(p,compact=false) %}
+<article class="entry paper" id="paper-{{ p.url.split('/')[-1] }}">
+  <div class="date">{{ p.year }}<small>{{ p.venue }}</small></div>
+  <div>
+    <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
+    {% if p.authors|length > 220 %}
+    <details class="authors"><summary>Dian Wu, Riccardo Rossi, Filippo Vicentini et al., including <strong>Qi Yang</strong> <span>Full author list</span></summary><p>{{ p.authors|safe }}</p></details>
+    {% else %}<p class="authors">{{ p.authors|safe }}</p>{% endif %}
+    <p class="citation">{{ p.citation }}</p>
+    {% if not compact %}
+    <div class="actions">
+    {% for label,url in p.links %}<a href="{{ url }}">{{ label }}{{ icon('out') }}</a>{% endfor %}
+    <button type="button" class="copy" data-text="{{ p.authors_text|replace('†','') }}. {{ p.title }}. {{ p.citation }}. {{ p.url }}" hidden>Copy citation</button>
+    </div>
+    {% endif %}
+  </div>
+</article>
+{% endmacro %}
